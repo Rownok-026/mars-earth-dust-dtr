@@ -1,10 +1,11 @@
 # Dust and the day–night surface temperature range on Mars and Earth
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25161882.svg)](https://doi.org/10.5281/zenodo.25161882)
 Code, derived data, result tables and figures for the research letter
 
 > Sarder, S. R. (2027). *Dust Narrows the Day–Night Surface Temperature Range by a Similar Fraction on Mars and Earth: The 2018 Martian Global Dust Storm and the June 2020 Saharan Dust Outbreak.* Earth and Space Science (submitted).
 
-Archived version: [Zenodo DOI – add after the first release]
+Archived version: https://doi.org/10.5281/zenodo.25161882 (all versions); v1.0.0 used in the paper: https://doi.org/10.5281/zenodo.25161883
 
 ## What the study does
 
