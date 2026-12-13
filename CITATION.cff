@@ -9,6 +9,7 @@ authors:
     email: "ocn23010.shamin@bmu.edu.bd"
 license: MIT
 version: "1.0.0"
+doi: 10.5281/zenodo.25161883
 keywords:
   - Mars
   - dust storm
