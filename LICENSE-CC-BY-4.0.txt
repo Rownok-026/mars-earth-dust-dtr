@@ -1,0 +1,8 @@
+The derived data (derived_data/), result tables (results/) and figures (figures/)
+in this repository are © 2026 Shamin Rownok Sarder, and are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Raw input data are not included and remain under their providers' terms
+(see data/README.md).

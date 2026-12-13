@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# raw data are not committed
+*.nc
+*.nc4
+*.bin

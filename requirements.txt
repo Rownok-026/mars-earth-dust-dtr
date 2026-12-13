@@ -1,0 +1,7 @@
+numpy>=2.0
+pandas>=2.2
+xarray>=2024.1
+netCDF4
+dask
+scipy>=1.11
+matplotlib>=3.8
